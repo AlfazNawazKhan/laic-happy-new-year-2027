@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operation 2027 | Abu Laic</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Rajdhani:wght@500;700&family=Inter:wght@400;600&family=Hind+Siliguri:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div id="boot" role="dialog" aria-label="Loading">
+  <button id="skip" class="btn small">Skip</button>
+  <div id="load">
+    <div class="scan"></div>
+    <ul id="log" aria-live="polite"></ul>
+    <div class="bar"><i id="fill"></i></div>
+  </div>
+  <div id="ready" hidden>
+    <h2>OPERATION 2027</h2>
+    <p>SUBJECT: ABU LAIC<br>MISSION STATUS: READY</p>
+    <button id="start" class="btn">INITIALIZE MISSION</button>
+  </div>
+</div>
+
+<nav>
+  <a href="#brief">Briefing</a><a href="#modes">Modes</a><a href="#journey">Journey</a><a href="#message">Message</a><a href="#event">2027</a>
+  <button id="sound" aria-pressed="false">Sound: off</button>
+</nav>
+
+<main>
+<section id="brief">
+  <h1>NEW YEAR PROTOCOL: <span>2027</span></h1>
+  <p class="lead">A special mission dedicated to someone who made Diploma Engineering life more memorable.</p>
+  <dl class="panel">
+    <dt>Operation</dt><dd>New Year 2027</dd>
+    <dt>Operative</dt><dd>Abu Laic</dd>
+    <dt>Classification</dt><dd>Best Friend</dd>
+    <dt>Specialization</dt><dd>PUBG Gamer<br>Mechanical Engineering</dd>
+    <dt>Mission status</dt><dd class="live">New Chapter Unlocked</dd>
+  </dl>
+  <p>One more year completed. A new mission unlocked.</p>
+</section>
+
+<section id="modes">
+  <h2>Different Skills. One Legendary Personality.</h2>
+  <div class="split">
+    <article class="game">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Crosshair emblem over a map grid">
+        <path class="faint" d="M0 50H200M0 100H200M0 150H200M50 0V200M100 0V200M150 0V200"/>
+        <circle cx="100" cy="100" r="62"/><circle class="pulse" cx="100" cy="100" r="34"/>
+        <path d="M100 20V70M100 130V180M20 100H70M130 100H180M100 82L116 110H84Z"/>
+      </svg>
+      <h3>PUBG GAMER</h3>
+      <p>GAME MODE: LEGENDARY<br>SKILL: SURVIVE. STRATEGIZE. WIN.</p>
+    </article>
+    <div class="core" aria-hidden="true">×</div>
+    <article class="mech">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Rotating gears with measurement lines">
+        <path class="gear" data-x="82" data-y="88" data-r="52" data-t="14"/>
+        <path class="gear rev" data-x="146" data-y="138" data-r="30" data-t="8"/>
+        <path class="faint" d="M30 176H134M30 170V182M134 170V182M82 20V176M10 88H190"/>
+      </svg>
+      <h3>MECHANICAL ENGINEER</h3>
+      <p>ENGINEERING MODE: ACTIVE<br>THINK. DESIGN. BUILD.</p>
+    </article>
+  </div>
+</section>
+
+<section id="journey">
+  <h2>FROM CLASSROOMS TO NEW CHAPTERS</h2>
+  <ol class="line">
+    <li><button aria-expanded="false">Diploma Engineering Life</button><p lang="bn">যেখান থেকে আমাদের গল্পটা শুরু।</p></li>
+    <li><button aria-expanded="false">Shared Experiences</button><p lang="bn">একসাথে পার করা সময়গুলো।</p></li>
+    <li><button aria-expanded="false">Brotherhood</button><p lang="bn">বন্ধুত্ব থেকে ভাইয়ের মতো সম্পর্ক।</p></li>
+    <li><button aria-expanded="false">New Challenges</button><p lang="bn">সামনে নতুন পথ, নতুন লড়াই।</p></li>
+    <li><button aria-expanded="false">New Year 2027</button><p lang="bn">নতুন অধ্যায়ের শুরু।</p></li>
+  </ol>
+  <p lang="bn">ক্লাসরুম, ক্যাম্পাস আর ডিপ্লোমা জীবনের সেই সময়গুলো পেরিয়ে আমরা এখন জীবনের নতুন একটা অধ্যায়ে।</p>
+</section>
+
+<section id="message">
+  <h2>Personal Transmission</h2>
+  <div class="panel letter" lang="bn">
+    <p>প্রিয় আবু লাইচ,</p>
+    <p>দেখতে দেখতে আরও একটা বছর শেষ হয়ে গেল। ডিপ্লোমা লাইফের সেই দিনগুলো থেকে শুরু করে আজ পর্যন্ত, অনেক কিছুই বদলেছে। সময়ের সাথে আমরা সবাই নিজের নিজের জায়গায় এগিয়ে যাচ্ছি, শুরু হচ্ছে জীবনের নতুন নতুন অধ্যায়।</p>
+    <p>নতুন বছর ২০২৭ তোমার জীবনে অনেক ভালো কিছু নিয়ে আসুক। তোমার স্বপ্নগুলো পূরণ হোক, ক্যারিয়ারে সফল হও, নিজের পছন্দের কাজগুলো করার সুযোগ পাও এবং সবসময় ভালো থাকো।</p>
+    <p>PUBG-এর battlefield হোক কিংবা বাস্তব জীবনের challenges, সব জায়গায় নিজের best টা দিও। আর Mechanical Engineering-এর মানুষ হিসেবে জীবনের প্রতিটা problem-এর একটা smart solution খুঁজে বের করার ক্ষমতাটা ধরে রেখো!</p>
+    <p>বন্ধুত্বটা যেন এভাবেই থাকে। সামনে আরও অনেক স্মৃতি তৈরি হবে, আরও অনেক গল্প জমবে।</p>
+    <p>Happy New Year 2027, Abu Laic!</p>
+    <p>তোমার জন্য অনেক অনেক শুভকামনা রইল।</p>
+    <p>— Alfaz Nawaz Khan Shrabon</p>
+  </div>
+</section>
+
+<section id="event">
+  <p>MISSION COMPLETE<br>OLD YEAR: 2026<br>NEW YEAR: 2027</p>
+  <div class="reveal">
+    <svg viewBox="0 0 200 200" aria-hidden="true"><path class="gear slow" data-x="100" data-y="100" data-r="94" data-t="36"/><circle class="pulse" cx="100" cy="100" r="74"/></svg>
+    <h2><small>HAPPY NEW YEAR</small>2027</h2>
+  </div>
+</section>
+
+<section id="final">
+  <h2>NEW YEAR. NEW CHALLENGES. SAME BROTHERHOOD.</h2>
+  <p>Keep playing. Keep building. Keep winning.</p>
+  <p lang="bn">তুমি ভালো থেকো, সামনে অনেক দূর এগিয়ে যাও।</p>
+  <p class="sign">ALFAZ NAWAZ KHAN SHRABON</p>
+  <button id="replay" class="btn">REPLAY OPERATION 2027</button>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
